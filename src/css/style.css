@@ -8,3 +8,185 @@ body {
   margin-inline: auto;
   padding-inline: 20px;
 }
+.header-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 70px;
+  padding-bottom: 50px;
+}
+#search-movie {
+  background-color: #1a1a1a;
+  border: #3a3a3a 1px solid;
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  width: 300px;
+}
+#search-movie:hover {
+  animation: movieSearchColorChange 10s infinite ease-in-out;
+  transition: background-color 0.5s ease;
+}
+
+@keyframes movieSearchColorChange {
+  0% {
+    background-color: #1a1a1a;
+  }
+  10% {
+    background-color: #1d1d1d;
+  }
+  20% {
+    background-color: #212121;
+  }
+  30% {
+    background-color: #252525;
+  }
+  40% {
+    background-color: #292929;
+  }
+  50% {
+    background-color: #2d2d2d;
+  }
+  60% {
+    background-color: #292929;
+  }
+  70% {
+    background-color: #252525;
+  }
+  80% {
+    background-color: #212121;
+  }
+  90% {
+    background-color: #1d1d1d;
+  }
+  100% {
+    background-color: #1a1a1a;
+  }
+}
+
+.search-form {
+  margin-right: 530px;
+}
+.genre {
+  background-color: #1a1a1a;
+  border: #3a3a3a 1px solid;
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  text-align: center;
+  margin-right: 50px;
+}
+.sort {
+  background-color: #1a1a1a;
+  border: #3a3a3a 1px solid;
+  padding: 10px 25px 10px 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+select {
+  background-color: #1a1a1a;
+  text-align: center;
+  appearance: none;
+}
+.movie_list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 20px;
+  background-color: #000000;
+}
+.movie_item {
+  width: 23%;
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  color: #ffffff;
+}
+.movie_item:hover {
+  animation: movieItemColorChange 15s infinite ease-in-out;
+  transition: background-color 0.5s ease;
+}
+@keyframes movieItemColorChange {
+  0% {
+    background-color: #1a1a1a;
+  }
+  10% {
+    background-color: #1d1d1d;
+  }
+  20% {
+    background-color: #212121;
+  }
+  30% {
+    background-color: #252525;
+  }
+  40% {
+    background-color: #292929;
+  }
+  50% {
+    background-color: #2d2d2d;
+  }
+  60% {
+    background-color: #292929;
+  }
+  70% {
+    background-color: #252525;
+  }
+  80% {
+    background-color: #212121;
+  }
+  90% {
+    background-color: #1d1d1d;
+  }
+  100% {
+    background-color: #1a1a1a;
+  }
+}
+
+.movie_photo {
+  width: 100%;
+  height: 250px;
+  padding: 10px;
+}
+
+.movie_img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+}
+
+.movie_info {
+  padding: 15px;
+}
+
+.movie_title {
+  font-size: 18px;
+  margin-bottom: 8px;
+  font-weight: bold;
+  padding-bottom: 5px;
+}
+
+.movie_year {
+  font-size: 14px;
+  color: #8a8a8a;
+  padding-bottom: 5px;
+}
+
+.movie_description {
+  font-size: 14px;
+  color: #bdbdbd;
+  padding-bottom: 5px;
+  line-height: 1.4;
+}
+
+.movie_genre {
+  font-size: 13px;
+  color: #8a8a8a;
+  padding-bottom: 5px;
+}
+
+.movie_rating {
+  font-size: 16px;
+  color: #ffbd00;
+  font-weight: bold;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}

@@ -1,8 +1,8 @@
 import movies from "./data.js";
 import { renderMovies } from "./render.js";
 import { searchFilm } from "./search.js";
-import { filterByGenre } from "./filterbygenre.js";
-import { sortedMovies } from "./sort.js";
+import { filterByGenre } from "./filteredByGenre.js";
+import { sortedMovies } from "./sorted.js";
 
 const moviesContainer = document.querySelector("[data-movies]");
 
@@ -20,8 +20,7 @@ inputSearchFilm.addEventListener("input", handleSearchFilm);
 // Фільтрація за жанром
 const buttonFilterByGenre = document.querySelector("[data-filter]");
 const handleFilter = (event) => {
-  const currentUserGenre = event.target.dataset.genre;
-
+  const currentUserGenre = event.target.value;
   if (currentUserGenre) {
     const filteredFilms = filterByGenre(currentUserGenre, movies);
     renderMovies(filteredFilms, moviesContainer);

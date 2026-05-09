@@ -19,72 +19,33 @@
       <div class="container header-container">
         <div class="search">
           <form class="search-form">
-            <label>
-              <input
-                id="search-movie"
-                type="search"
-                placeholder="Search"
-                data-search
-              />
-            </label>
+            <input
+              id="search-movie"
+              type="search"
+              placeholder="Search"
+              data-search
+            />
           </form>
         </div>
-        <div class="ganre" data-filter>
-          <h2 class="header-title">Genre</h2>
-          <ul class="ganre-list">
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="drama">Драма</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="crime">Кримінал</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="mystery">Містика</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="biography">
-                Біографічні
-              </button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="western">Вестерн</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="comedy">Комедія</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="family">Сімейні</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="animation">
-                Анімаційні
-              </button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="romance">
-                Романтичні
-              </button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="music">Мюзикли</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="adventure">
-                Пригоди
-              </button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="thriller">
-                Триллер
-              </button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="sci-fi">Сай-фай</button>
-            </li>
-            <li class="ganre-item">
-              <button class="ganre-button" data-genre="action">Екшн</button>
-            </li>
-          </ul>
+
+        <div class="genre">
+          <select name="genre" id="genre" data-filter>
+            <option disabled selected>Genre</option>
+            <option value="mystery">Містика</option>
+            <option value="crime">Кримінал</option>
+            <option value="drama">Драма</option>
+            <option value="biography">Біографічні</option>
+            <option value="western">Вестерн</option>
+            <option value="comedy">Комедія</option>
+            <option value="family">Сімейні</option>
+            <option value="animation">Анімаційні</option>
+            <option value="romance">Романтичні</option>
+            <option value="music">Мюзикли</option>
+            <option value="adventure">Пригоди</option>
+            <option value="thriller">Триллер</option>
+            <option value="sci-fi">Сай-фай</option>
+            <option value="action">Екшн</option>
+          </select>
         </div>
         <div class="sort">
           <select name="sort" id="sort" data-sort>
@@ -95,6 +56,7 @@
         </div>
       </div>
     </header>
+
     <main>
       <section class="movies">
         <div class="container">
